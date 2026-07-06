@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Element Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <header>
+      <div class="logo-area">
+        <svg class="logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+          <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+          <line x1="12" y1="22.08" x2="12" y2="12"></line>
+        </svg>
+        <h1>Element Exporter</h1>
+      </div>
+      <p class="subtitle">Extract clean HTML with inlined styles</p>
+    </header>
+
+    <main>
+      <button id="inspect-btn" class="primary-btn">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <circle cx="12" cy="12" r="3"></circle>
+        </svg>
+        <span>Select Element</span>
+      </button>
+
+      <section class="preferences">
+        <h2>Options</h2>
+        <div class="control-group">
+          <label class="toggle-control">
+            <span class="label-text">Outer HTML (Include Tag)</span>
+            <input type="checkbox" id="opt-outer" checked>
+            <span class="control-indicator"></span>
+          </label>
+        </div>
+
+        <div class="control-group">
+          <label class="toggle-control">
+            <span class="label-text">Clean Classes & IDs</span>
+            <input type="checkbox" id="opt-clean" checked>
+            <span class="control-indicator"></span>
+          </label>
+        </div>
+
+        <div class="control-group">
+          <label class="toggle-control">
+            <span class="label-text">Include Comments</span>
+            <input type="checkbox" id="opt-comments">
+            <span class="control-indicator"></span>
+          </label>
+        </div>
+      </section>
+
+      <div id="status-bar" class="status-bar hidden">
+        <span class="pulse"></span>
+        <span id="status-text">Select element on page...</span>
+      </div>
+    </main>
+
+    <footer>
+      <p>Element Exporter v1.0.0</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
